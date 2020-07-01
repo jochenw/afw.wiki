@@ -14,3 +14,5 @@ Available tools include
   you can replace it later on with Guice, if required. In other words, you can start small, and grow later, without any
   fear of limitations.
 * A logger facade, which acts as a bridge to a real logging framework. (Log4j, Log4j2, java.util.logging, SLF4J, or simple file logging are supported targets.)
+* A **real lot** of minor utility functions in the style of [Apache Commons](https://commons.apache.org/), but typically much more terse, and concise.
+ 
